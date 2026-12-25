@@ -154,7 +154,7 @@ if (book.settings?.someFeature === true) { ... }
 ```
 feat(outline): 卷纲支持按承诺章数硬校验
 fix(recovery): 恢复路径不再对已有卷纲的卷重烧大纲
-docs(readme): 补充 AGPL-3.0 说明
+docs(readme): 补充 MITNC-1.1 说明
 test(v108): 覆盖人物活性回填的幂等性
 ```
 
@@ -173,4 +173,4 @@ test(v108): 覆盖人物活性回填的幂等性
 
 ## 许可证
 
-本项目采用 **AGPL-3.0**。提交贡献即表示你同意你的贡献以同一协议授权。
+本项目采用 **MITNC-1.1**（MIT + No Capture License，`LicenseRef-MITNC-1.1`，source-available，非 OSI 开源协议）。提交贡献即表示你同意你的贡献以同一协议授权。

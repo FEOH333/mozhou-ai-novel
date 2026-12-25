@@ -3,7 +3,7 @@
 > A **local-first, AI-native** production system for long-form Chinese web novels.
 > It writes from a one-line idea all the way to a finished book — not "AI writes you a paragraph," but a **resumable, auditable, settleable** long-form production line.
 
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D23.8-brightgreen.svg)](https://nodejs.org/)
 [![CI](https://github.com/FEOH333/mozhou-ai-novel/actions/workflows/ci.yml/badge.svg)](https://github.com/FEOH333/mozhou-ai-novel/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-1594%20passed-brightgreen.svg)](#testing)
@@ -208,17 +208,14 @@ Uses Node's built-in test runner (`node:test`). **Node ≥ 23.8 is required** �
 
 ## License
 
-**AGPL-3.0** (GNU Affero General Public License v3.0).
+**MITNC-1.1** (MIT + No Capture License, `LicenseRef-MITNC-1.1`; source-available, not OSI Open Source).
 
 What that means:
 
-- ✅ You may freely use, modify, and distribute this project
-- ✅ You may modify it and use it internally in a self-hosted service
-- ⚠️ If you **distribute** a modified version, you must open-source your changes under the same license
-- ⚠️ **If you turn Mozhou into an online service (even API-only), you must publish your complete source code**
-
-That is the key difference between AGPL and GPL (Section 13: network interaction also constitutes "distribution").
-The intent is straightforward: **no one gets to wrap Mozhou in a shell and turn it into a closed-source commercial service.**
+- ✅ For everyone other than an Excluded Party: free to use, copy, modify, merge, publish, distribute, sublicense, and sell commercially
+- ⛔ For Excluded Parties and their Controlled Groups (entities that train general-purpose/foundation AI models on publicly available third-party works and impose asymmetric research restrictions or asymmetric VIP gating without qualifying for a safe harbor): all rights reserved, including TDM rights under EU Directive 2019/790 Art. 4(3)
+- ℹ️ Non-Excluded licensees may still send the Work to third-party AI services for ephemeral session-scoped inference (see Section 2(d))
+- ℹ️ Prior releases remain licensed under `AGPL-3.0`; GitHub displays this custom license as `Other`
 
 Full terms in [`LICENSE`](./LICENSE).
 

@@ -3,7 +3,7 @@
 > 本地运行、AI 本位的长篇中文网文自动创作系统。
 > 从灵感一路自动写到完本——不是"AI 帮你写一段"，而是一条**可恢复、可审校、可结算**的长篇生产线。
 
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D23.8-brightgreen.svg)](https://nodejs.org/)
 [![CI](https://github.com/FEOH333/mozhou-ai-novel/actions/workflows/ci.yml/badge.svg)](https://github.com/FEOH333/mozhou-ai-novel/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-1594%20passed-brightgreen.svg)](#测试)
@@ -210,17 +210,14 @@ npm test
 
 ## 许可证
 
-**AGPL-3.0**（GNU Affero General Public License v3.0）。
+**MITNC-1.1**（MIT + No Capture License，`LicenseRef-MITNC-1.1`，source-available，非 OSI 开源协议）。
 
 这意味着：
 
-- ✅ 你可以自由使用、修改、分发本项目
-- ✅ 你可以在自建服务中修改后内部使用
-- ⚠️ 一旦你**分发**修改版，必须以同样协议开源你的修改
-- ⚠️ **把墨舟改造成在线服务对外提供（哪怕只提供 API），也必须公开你的全部源码**
-
-这就是 AGPL 与 GPL 的关键差别（第 13 条：网络交互同样构成"分发"）。
-目的很直接：**不让任何人把墨舟套个壳就变成闭源商业服务。**
+- ✅ 对非排除方（Excluded Party 以外的所有人）：可自由使用、复制、修改、合并、发布、分发、再授权及商用
+- ⛔ 对排除方及其控制集团（基于公开第三方作品训练通用/基础 AI 模型，并存在不对称研究限制或不对称 VIP 门控且不符合安全港条件的实体）：保留全部权利（包括 EU 2019/790 第 4(3) 条项下的文本与数据挖掘权利）
+- ℹ️ 非排除方仍可将本项目用于第三方 AI 工具的临时会话推理（详见条款第 2(d) 条）
+- ℹ️ 此前已发布的历史版本仍按当时的 `AGPL-3.0` 协议授权；GitHub 上本协议显示为 `Other`
 
 完整条款见 [`LICENSE`](./LICENSE)。
 
